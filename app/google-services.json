@@ -12,7 +12,20 @@
           "package_name": "com.example.notasapp"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "746565707932-e9hp89i6ecjf36tc17uv3i3oajhe91pp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.notasapp",
+            "certificate_hash": "9ab8c300656a127740100d9c7eab366642d3a96c"
+          }
+        },
+        {
+          "client_id": "746565707932-totilt5atvols36ujdhh8kic7vtr5cqr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyBTtbGKOtlJ88TCQUpTXFuOBzbnYeNxaSg"
@@ -20,7 +33,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "746565707932-totilt5atvols36ujdhh8kic7vtr5cqr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }
