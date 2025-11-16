@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "746565707932",
+    "project_id": "notasapp-860a6",
+    "storage_bucket": "notasapp-860a6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:746565707932:android:87d02d852302e50c5ae559",
+        "android_client_info": {
+          "package_name": "com.example.notasapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTtbGKOtlJ88TCQUpTXFuOBzbnYeNxaSg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
